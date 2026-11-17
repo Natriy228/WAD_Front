@@ -1,0 +1,21 @@
+.inputField {
+    display: flex;
+    width: 97.02%;
+    padding-left: 1.49%;
+    margin-top: 8px;
+}
+.inputField > input {
+    width: 100%;
+}
+
+.inputField > Button {
+	display: block;
+	width: 150px;
+	padding: 12px 0;
+	background-color: #365edc;
+	color: white;
+	text-align: center;
+	font-size: 18;
+	border: 0;
+	cursor: pointer;
+}

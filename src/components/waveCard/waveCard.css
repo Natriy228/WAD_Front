@@ -1,0 +1,43 @@
+.waveCard {
+	position: relative;
+    width: 47.76%;
+    height: 380px;
+    overflow: hidden;
+    background-color: #9c9b9b;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.waveCardTitle {
+	font-family: 'Times New Roman', Times, serif;
+	font-weight: bold;
+	font-size: 18;
+	color: black;
+	text-shadow: 2px 2px 5px white;
+	text-align: left;
+	position: absolute;
+	z-index: 10;
+	bottom: 40px;
+	margin-left: 2%;
+}
+
+.waveCardDescription {
+	font-family: 'Times New Roman', Times, serif;
+	font-size: 14;
+	line-height: 1.17;
+	color: black;
+	text-shadow: 2px 2px 5px white;
+	text-align: left;
+	position: absolute;
+	z-index: 10;
+	bottom: 20px;
+	margin-left: 2%;
+}
+
+.waveCardImage {
+	position: absolute;
+	left: 0;
+	z-index: 0;
+	width: 100%;
+}
