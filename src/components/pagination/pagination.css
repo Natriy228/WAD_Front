@@ -1,0 +1,23 @@
+.paginationField {
+    display: flex;
+    flex-direction: row;
+    background: 0; 
+    justify-content: space-around;
+    align-items: center;
+}
+
+.paginationButton {
+    background: 0;
+    width: 40px;
+    height: 40px;
+    color: black;
+    border: 0;
+    font-family: 'Times New Roman', Times, serif;
+	font-size: 25px;
+}
+
+.pageNum {
+    font-family: 'Times New Roman', Times, serif;
+	font-size: 20px;
+    color: black;
+}

@@ -1,0 +1,76 @@
+.defaultInputsContainer {
+    margin-top: 30%
+}
+
+.draftHeader {
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+	font-size: 24px;
+    margin-bottom: 2%;
+}
+
+.afterDraftPageLabel {
+    padding-top: 7%
+}
+
+.wideInputTextField {
+    min-height: 80px;
+}
+
+.fileInput {
+    display: flex;
+    flex-direction: row;
+    gap: 2%;
+    align-items: center;
+    justify-content: start;
+    padding-left: 4%;
+    margin-top: 2%;
+}
+
+.selectFileButton::file-selector-button {
+    background-color: #365edc;
+    border: 0;
+	cursor: pointer;
+	color: white;
+	height: 2vh;
+    border-radius: 5px;
+	font-family: 'Times New Roman', Times, serif;
+	font-size: 14px
+}
+
+.selectFileButton {
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+	font-size: 16px
+}
+
+.extraInputsContainer {
+    margin-top: 7%
+}
+
+.defText {
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+	font-size: 18px
+}
+
+.draftControls {
+    margin-top: 4%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.deactivatedSubmitButton {
+    background: #1b2752;
+	cursor: default;
+	color: lightgray;
+	border: 0;
+	width: 60%;
+	height: 4.58vh;
+    border-radius: 10px;
+	font-family: 'Times New Roman', Times, serif;
+	font-size: 20px
+}
