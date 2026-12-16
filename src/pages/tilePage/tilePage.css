@@ -1,0 +1,20 @@
+.cardsTile {
+	width: 100%;
+	margin-top: 4px;
+	display: flex;
+	justify-content: flex-start;
+	gap: 8px 1.49%;
+	margin-left: 1.49%;
+	flex-wrap: wrap;
+	max-height: 88vh;
+	overflow-x: hidden;
+	overflow-y: scroll;
+	scrollbar-width: none
+}
+
+.tileErrorText {
+    font-family: 'Times New Roman', Times, serif;
+	font-size: 40px;
+    font-weight: bold;
+    color: black;
+}
