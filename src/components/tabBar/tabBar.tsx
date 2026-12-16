@@ -8,6 +8,7 @@ import "./tabBar.css";
 import { useDispatch, useSelector } from "react-redux";
 import { type AppDispatch, type RootState } from "../../store.ts"
 import { logout } from "../../slices/usersSlice.ts";
+import { setTapeWaveID } from "../../slices/wavesSlice.ts";
 
 export const TabBar: FC = () => {
   const navigate = useNavigate();
@@ -17,6 +18,7 @@ export const TabBar: FC = () => {
   const goToTile = () => navigate(ROUTES.TILE)
 
   const goToTape = () => {
+    dispatch(setTapeWaveID(1))
     navigate(`${ROUTES.TAPE}`)
   };
 

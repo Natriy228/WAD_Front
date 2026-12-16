@@ -47,7 +47,8 @@ export const TapePage: FC = () => {
   return (
     <div className="wavePage">
       <div className="waveVideoBox">
-        <video className="waveVideo" src={curTapeWave.video} autoPlay loop muted playsInline />
+        {curTapeWave.video !== "" && <video className="waveVideo" src={curTapeWave.video} autoPlay loop muted playsInline />}
+        {curTapeWave.video === "" && <video className="waveVideo" src={"/UVVideo.mp4"} autoPlay loop muted playsInline />}
       </div>
       {!curTapeWave?.liked && <Button className="likeButton" onClick={handleLike} active={isAutentificated}><img src="/icons/button_notliked.png" width={64} height={64}></img></Button>}
       {curTapeWave?.liked && <Button className="likeButton" onClick={handleLike} active={isAutentificated}><img src="/icons/button_liked.png" width={64} height={64}></img></Button>}

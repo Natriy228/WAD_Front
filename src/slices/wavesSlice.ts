@@ -162,7 +162,6 @@ const wavesSlice = createSlice({
       })
       .addCase(getWave.fulfilled, (state, action) => {
         state.curTapeWave = action.payload
-        state.curTapeWaveID = state.curTapeWave.id
       })
       .addCase(getWave.rejected, (state) => {
         state.curTapeWave = null;
